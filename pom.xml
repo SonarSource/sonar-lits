@@ -43,7 +43,7 @@
   </issueManagement>
 
   <properties>
-    <sonar.plugin.api.version>14.3.0.5639</sonar.plugin.api.version>
+    <sonar.plugin.api.version>14.4.0.5671</sonar.plugin.api.version>
     <scanner.engine.version>13.23.0.7057</scanner.engine.version>
     <!-- used for deployment to SonarSource Artifactory -->
     <gitRepositoryName>sonar-lits</gitRepositoryName>
