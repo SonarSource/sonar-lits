@@ -44,7 +44,7 @@
 
   <properties>
     <sonar.plugin.api.version>14.4.0.5671</sonar.plugin.api.version>
-    <scanner.engine.version>13.24.0.7203</scanner.engine.version>
+    <scanner.engine.version>13.25.0.7217</scanner.engine.version>
     <!-- used for deployment to SonarSource Artifactory -->
     <gitRepositoryName>sonar-lits</gitRepositoryName>
     <!-- Release: enable publication to Bintray -->
