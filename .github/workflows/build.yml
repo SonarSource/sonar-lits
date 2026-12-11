@@ -107,7 +107,7 @@ jobs:
         run: |
           mvn test -DjavaVersion="LATEST_RELEASE" -Dsonar.runtimeVersion=${{ matrix.sq_version }} -Dmaven.test.redirectTestOutputToFile=false -B -e -V
       - name: Generate test report on failure
-        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
+        uses: step-security/test-reporter@17e512c03c4872925520bbbcd3a49f16939a3bd8 # v3.3.1
         if: failure()
         with:
           name: Plugin QA Test Report (${{ matrix.sq_version }})
